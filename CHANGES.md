@@ -99,6 +99,7 @@
 * (Java/Python/Go) DebeziumIO: `readAsJson()` now emits Debezium transaction metadata with `provide.transaction.metadata=true` (Python/Go via `connection_properties`) ([#40784](https://github.com/apache/beam/issues/40784)).
 * (Python) Made `beam.managed.ICEBERG_CDC` public, for reading an Iceberg table's inserts, updates and deletes with `beam.managed.Read` ([#41654](https://github.com/apache/beam/pull/41654)).
 * (Java) `HL7v2Message` now exposes the parsed content of an HL7v2 message through `getParsedData()`, so HL7v2IO users who do not use schematized parsing can read it ([#20452](https://github.com/apache/beam/issues/20452)).
+* (Java/YAML) The Spanner read SchemaTransform (`spanner_read:v1`, YAML `ReadFromSpanner`) now accepts a timestamp bound (`timestamp_bound_mode` with `read_timestamp`, or `staleness` and `time_unit`) for point-in-time and stale reads, plus `host` and `emulator_host`, like the legacy Python `ReadFromSpanner` ([#22480](https://github.com/apache/beam/issues/22480)).
 
 ## Improvements
 
